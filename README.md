@@ -1,58 +1,127 @@
-# Estruturas de Dados em Python
+# Estrutura de Dados em Python
 
-Projeto com implementações de estruturas de dados clássicas em Python.
+Repositório com a resolução da atividade **AC2 de Estrutura de Dados**, desenvolvida em **Python**, contendo implementações práticas de pilhas, filas, deques, árvores binárias e simulações de cenários reais para reforço dos conceitos da disciplina.
 
-## Conteúdo
-- Pilha
-- Fila
-- Deque
-- Árvores binárias
-- Busca em largura
-- Recursão
+## Objetivo
 
-## arvore
-Implementação de busca em largura em uma árvore binária.
+Este projeto foi desenvolvido para praticar:
 
-## compare_arvore
-uma função recursiva chamada **ComparaArvores** que receba duas árvores e compara se são iguais.
+* Implementação manual de estruturas de dados
+* Manipulação de memória com nós encadeados
+* Recursividade
+* Busca em largura em árvores
+* Simulações com estruturas lineares
+* Organização lógica de algoritmos
 
-se árvores são iguais caso elas tenham exatamente a mesma estrutura e os mesmos valores armazenados exatamente nos mesmos nós.
+## Tecnologias utilizadas
 
-## deque_dinamico
-uma estrutura de dados que é ao mesmo tempo uma pilha e fila dinâmica usando um deque dinâmico. implementando todos os métodos de uma fila e de um pilha dinâmica na estrutura aproveitando tudo o que for possível do deque. 
+* Python 3
+* Jupyter Notebook
 
-## fila
+## Conteúdo do projeto
 
-Escreva uma função chamada **compara** que receba como parâmetro uma pilha e uma fila. Ela deve retornar True caso as duas estruturas passadas como parâmetro sejam iguais e False caso contrário. Um pilha e uma fila são consideradas iguais tanto quando os elementos estão na mesma ordem ou em ordem contrária. Por exemplo, a pilha A=[0,1,2,3,4] é igual as filas B = [0,1,2,3,4] e C = [4,3,2,1,0].
+O notebook principal contém os seguintes exercícios:
 
-- Você deve garantir que ao final da função, a pilha e fila passadas como parâmetro estejam intactas, isto é, como os mesmos valores passados como entrada. 
+### Exercício 1 — Comparação entre pilha e fila
 
-## pilha
+Criação da função `compara()` para verificar se uma pilha e uma fila possuem:
 
-um programa onde o cliente utiliza o tipo abstrato de dados Pilha para simular uma sessão com um caixa de banco. Contrariando à maioria dos bancos,este o último cliente a chegar será sempre o primeiro a ser obtido.
+* mesma ordem
+* ou ordem inversa
 
-classes que representem informações sobre um cliente do banco e uma transação. Para cada cliente é armazenado um nome, saldo na conta corrente e uma referência à transação. Para cada transação, é armazenado o tipo de transação (depósito ou retirada) e o valor da transação.
+### Exercício 2 — Simulação de caixa bancário
 
-Após cada cinco clientes serem processados, é exibido o tamanho da pilha e o nome do próximo cliente a ser atendido.
+Sistema que utiliza **pilha** para atendimento de clientes em ordem LIFO.
 
-## similacao_aeroporto
+### Exercício 3 — Simulação de aeroporto
 
-um programa que simula a operação de um aeroporto movimentado que possui apenas duas pistas para controlar pouso e decolagem. supondo que cada pouso ou decolagem leva 15 minutos para ser completamente realizado. Uma solicitação de pista é efetuada a cada intervalo de 5 minutos, e a probabilidade de uma solicitação de um pouso é a mesma de uma decolagem. A prioridade é dada às aeronaves que solicitam pouso. Se uma solicitação não puder ser atendida, ela é acrescentada à fila de pouso ou decolagem.
+Controle de:
 
-o programa simula 120 minutos de atividade do aeroporto. Cada solicitação de liberação de pista tem o controle da hora do pedido a ser acrescentada à fila apropriada. A saída do programa inclui o conteúdo final da fila, o número de pousos e decolagens completados e o número médio de minutos gastos em cada fila.
+* pousos
+* decolagens
+* prioridade de aeronaves
 
-## Treepath
+Utilizando filas dinâmicas.
 
-Modifique a árvore binária de busca ensinada nesta disciplina e dê o nome de **TreePath**. Acrescente nessa árvore um método chamado **caminhos**. Esse método deve preencher um objeto da lista duplamente ligada fornecida junto com este notebook com a soma do valores dos nós que estão no caminho de cada um dos nós folhas até a raiz da árvore. Por exemplo, considere a árvore apresentada abaixo:
+### Exercício 4 — Busca em largura em árvore
 
+Implementação de **Breadth-First Search (BFS)** em árvore binária.
+
+### Exercício 5 — Fila e pilha com deque
+
+Estrutura híbrida capaz de funcionar como:
+
+* fila
+* pilha
+
+### Exercício 6 — Comparação recursiva de árvores
+
+Função recursiva `ComparaArvores()` para validar:
+
+* estrutura
+* conteúdo dos nós
+
+### Exercício 7 — Soma de caminhos em árvore
+
+Classe `TreePath` para calcular a soma dos valores do caminho:
+
+**folha → raiz**
+
+## Estrutura do projeto
+
+```bash
+Python-main/
+ └── AtividadeAC2_EstruturaDeDados.ipynb
 ```
-            ___________61___________
-           |                        |
-       ____34_____              ____67____
-      |           |            |          |    
-      19__        50__      __66        __94__
-          |           |    |           |      |  
-         20           55   64          70     95
+
+## Como executar
+
+### 1. Clone o repositório
+
+```bash
+git clone <url-do-repositorio>
 ```
 
-Se a árvore acima fosse apresentada como entrada, o método **caminhos** deveria retornar uma lista duplamente ligada com os seguintes valores: [134, 200, 258, 292, 317], que é formada pelas seguites somas: [61+34+19+20, 61+34+50+55, 61+67+66+64, 61+67+94+70, 61+67+94+95].
+### 2. Instale o Jupyter
+
+```bash
+pip install notebook
+```
+
+### 3. Execute o notebook
+
+```bash
+jupyter notebook
+```
+
+Depois abra:
+
+```bash
+AtividadeAC2_EstruturaDeDados.ipynb
+```
+
+## Conceitos aplicados
+
+Durante o desenvolvimento foram utilizados:
+
+* Pilhas
+* Filas
+* Deques
+* Listas encadeadas
+* Árvores binárias
+* Recursão
+* Algoritmos de busca
+
+## Diferencial do projeto
+
+Este projeto mostra não apenas código acadêmico, mas também aplicação prática dos conceitos em cenários como:
+
+* banco
+* aeroporto
+* comparação estrutural de árvores
+
+Isso fortalece o entendimento real das estruturas de dados.
+
+## Autor
+
+Desenvolvido por **Gabriel Henrique Vieira de Oliveira** como atividade prática da disciplina de **Estrutura de Dados**.
